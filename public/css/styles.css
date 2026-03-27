@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0e8ff;
+}
+
+/* contenedor */
+.contenedor {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* tarjeta login */
+.login-card {
+    width: 320px;
+    padding: 40px;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 10px 40px rgba(107, 13, 173, 0.2);
+    border: 1px solid #e0d0f5;
+}
+
+/* titulo */
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: #d850d3;
+}
+
+/* inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9a0f5;
+    border-radius: 25px;
+    background: #fff;
+    outline: none;
+    color: #333;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #d850d3;
+}
+
+/* boton */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #d850d3;
+    color: white;
+    font-size: 16px;
+    font-family: 'Segoe UI', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(123, 47, 255, 0.4);
+}
+
+button:hover {
+    background: #9b4dca;
+}
